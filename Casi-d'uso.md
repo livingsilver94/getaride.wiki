@@ -1,1 +1,1 @@
-[[https://github.com/IngSW-unipv/Progetto-H/blob/master/docs/useCase.svg|alt=useCase]]
+[[docs/useCase.svg]]
