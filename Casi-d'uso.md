@@ -1,1 +1,1 @@
-[[docs/useCase.svg]]
+![](https://cdn.rawgit.com/IngSW-unipv/Progetto-H/7397c9a1/docs/useCase.svg)
