@@ -17,7 +17,7 @@ Il servizio è in grado di :
 Use case
 
 Creare una tratta: 
-Un GUIDATORE decide di mettere a disposizione i posti vuoti in auto ad altre persone. Si registra sul 
+Un guidatore decide di mettere a disposizione i posti vuoti in auto ad altre persone. Si registra sul 
 sito specificando la città di partenza, la città di arrivo e, se non coincidono, alcuni punti 
 intermedi per creare un percorso di viaggio. Successivamente indicherà la sua disponibilità ad 
 effettuare deviazioni dal tragitto indicato ed infine inserirà il prezzo che vorrebbe ricevere da 
