@@ -48,14 +48,14 @@ accetta o fino a quando non ci sono più guidatori disponibili
 Estensioni:
 *a) Se arrivo e partenza del guidatore e del passeggero non coincidono
 
-	- l'elenco dei guidatori disponibili viene ridotto a quelli che hanno dato il consenso a fare
-	  soste intermedie o deviazioni.
+- l'elenco dei guidatori disponibili viene ridotto a quelli che hanno dato il consenso a fare
+  soste intermedie o deviazioni.
 
 *b) se la ricerca non rileva nessun guidatore disponibile
 
-	- è possibile per il passeggero ampliare il raggio di ricerca fino a 10km 
-	- si ripetono i punti 3 e 4 dello scenario di successo
+- è possibile per il passeggero ampliare il raggio di ricerca fino a 10km 
+- si ripetono i punti 3 e 4 dello scenario di successo
 
 *c) la partenza o la destinazione non compaiono nella mappa
 
-	- viene visualizzato un messaggio di errore con la possibilità di ricominciare la ricerca
+- viene visualizzato un messaggio di errore con la possibilità di ricominciare la ricerca
