@@ -1,5 +1,5 @@
-## Visione del progetto
-*Descrizione introduttiva del progetto e delle sue caratteristiche principali*
+## Car Pooling
+Piattaforma che permette la condivisione di autoveicoli con creazione personalizzata di tratte.
 
 ## Indice
 - [[Requisiti]]
