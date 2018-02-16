@@ -1,61 +1,31 @@
-Il car sharing è una piattaforma web che ha come obiettivo la condivisione di autovetture private per 
-contenere le spese del viaggio. La piattaforma consente agli utenti registrati di fornire o richiedere 
-un passaggio.
+# Requisiti
 
-Il servizio è in grado di :
+## Requisisti funzionali
 
--  gestire la registrazione degli utenti e la loro indicizzazione all'inteno del database.
+Il sito permette di:
 
--  permettere all'utente passeggero di eseguire una ricerca per trovare il guidatore che soddisfi le   
-   sue esigenze
-
--  gestire fermate intermedie purchè entro una distanza e un tempo massimo (scelti dal guidatore) dal
-   tragitto prefissato.
+- registrarsi ed effettuare il log in
+- creare un viaggio
+- cercare un viaggio e di unirsi 
+- visualizzare le informazioni relative ai viaggi
+- effettuare il log out in qualsisi momento
 
 
+## Requisiti non funzionali
 
-Use case
+### Requisiti di prodotto
 
-Creare una tratta: 
-Un guidatore decide di mettere a disposizione i posti vuoti in auto ad altre persone. Si registra sul 
-sito specificando la città di partenza, la città di arrivo e, se non coincidono, alcuni punti 
-intermedi per creare un percorso di viaggio. Successivamente indicherà la sua disponibilità ad 
-effettuare deviazioni dal tragitto indicato ed infine inserirà il prezzo che vorrebbe ricevere da 
-ciascun passeggero.
+- Il sito garantisce che le azioni dell'utente siano interamente eseguite o scartate
 
+- L'interfaccia utente deve essere semplice e intuitiva da usare
 
+### Requisiti organizzativi
 
-Ricercare tratta comune:
+- Lo sviluppo del sito deve avvenire usando il linguaggio Python e il framework Django
+- Utilizzo di librerie preferibilmete open source
 
-Portata: sistema car sharing
-Livello: obiettivo utenti
-Attore primario: Passeggero
-Stakeholders: Guidatore
+### Requisisti esterni
 
-Prerequisisti: Entrambi gli utenti devono essere correttamente registrati
-
-Scenario principale di successo:
-
-1)  il passeggero inserisce una località di partenza e una di destinazione ed effettua la ricerca
-2)  il sistema trova uno o più guidatori che soddisfino i parametri di ricerca
-3)  il passeggero sceglie tra i guidatori proposti quello che preferisce e il sistema invia una 
-    notifica a quest'ultimo.
-4)  il guidatore accetta il trasporto.
-
-In caso il guidatore rifiutasse il trasporto, i punti 3 e 4 si ripetono fino a quando il guidatore non 
-accetta o fino a quando non ci sono più guidatori disponibili
-
-Estensioni:
-*a) Se arrivo e partenza del guidatore e del passeggero non coincidono
-
-- l'elenco dei guidatori disponibili viene ridotto a quelli che hanno dato il consenso a fare
-  soste intermedie o deviazioni.
-
-*b) se la ricerca non rileva nessun guidatore disponibile
-
-- è possibile per il passeggero ampliare il raggio di ricerca fino a 10km 
-- si ripetono i punti 3 e 4 dello scenario di successo
-
-*c) la partenza o la destinazione non compaiono nella mappa
-
-- viene visualizzato un messaggio di errore con la possibilità di ricominciare la ricerca
+- Il sito non deve violare nessuna delle proprietà intellettuali imposte da altri siti
+- Il prodotto deve essere consegnato nei limiti previsti dal regolamento del corso di ingegneria del sito con annessa la documentazione richiesta.
+- il sito non deve rendere publici dati personali
