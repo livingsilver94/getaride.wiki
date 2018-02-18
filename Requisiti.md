@@ -27,5 +27,5 @@ Il sito permette di:
 ### Requisisti esterni
 
 - Il sito non deve violare nessuna proprietà intellettuale
-- Il prodotto deve essere consegnato nei limiti previsti dal regolamento del corso Fondamenti di Informatica 2, compreso di documentazione.
+- Il prodotto deve essere consegnato nei limiti previsti dal regolamento del corso Fondamenti di Informatica 2, compreso di documentazione
 - Il sito non deve rendere pubblici dati personali
