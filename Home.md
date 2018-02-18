@@ -4,7 +4,6 @@ Piattaforma che permette la condivisione di autoveicoli con creazione personaliz
 ## Indice
 - [[Requisiti]]
 - [[Casi d'uso]]
-- [[Glossario]]
 - [[Modello di dominio]]
 - [[Architettura]]
 - [[Progetto]]
