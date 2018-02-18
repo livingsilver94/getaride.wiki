@@ -6,8 +6,9 @@ Il car pooling è una piattaforma web che ha come obiettivo quello di contenere 
 Il servizio è in grado di :
 
 - gestire la registrazione degli utenti e la loro indicizzazione all'interno del database.
-- permettere all'utente passeggero di eseguire una ricerca per trovare il guidatore che soddisfa le   
-   sue esigenze
+- permette al solo guidatore di creare un viaggio
+- permettere all'utente passeggero di eseguire una ricerca per trovare il guidatore che soddisfa le sue esigenze
+
 
 ### Attori
 
@@ -22,7 +23,7 @@ Il servizio è in grado di :
 **Livello**: utente  
 **Attore primario**: Guidatore
 
-**Prerequisiti**: Entrambi gli utenti devono essere correttamente registrati con mail, nome , cognome, password, data di nascita, numero di telefono e codice patente.
+**Prerequisiti**: L'utente devone essere correttamente registrato con mail, nome, cognome, password, data di nascita, numero di telefono e codice patente.
 
 **Scenario di successo principale**: Il guidatore decide di mettere a disposizione il proprio veicolo. L'utente inserisce il suo user e password e accede al sito, quindi inserisce una o più tratte indicando data, città di partenza, città di destinazione, orario di partenza, orario di destinazione, numero massimo dei passeggeri e prezzo per ogni tratta. L’utente viene quindi reindirizzato nella homepage e compare un messaggio di successo. 
 
@@ -41,8 +42,7 @@ Il servizio è in grado di :
 **Attore primario**: Passeggero  
 **Stakeholders**: Guidatore
 
-**Prerequisiti**: Entrambi gli utenti devono essere correttamente registrati con mail, nome,
-   cognome, password, data di nascita, numero di telefono e codice patente (per il guidatore).
+**Prerequisiti**: Entrambi gli utenti devono essere correttamente registrati con mail, nome, cognome, password, data di nascita, numero di telefono e codice patente (per il guidatore).
 La prenotazione dei viaggi deve essere effettuata almeno 24 ore prima dell'orario di partenza.
 
 **Scenario principale di successo**:
@@ -51,8 +51,8 @@ La prenotazione dei viaggi deve essere effettuata almeno 24 ore prima dell'orari
 3)  il passeggero sceglie tra i viaggi proposti quello a cui vuole aderire
 4)  il sistema accetta la richiesta del passeggero e lo registra al viaggio
 
-**Scenari alternativi**:  
-
+**Scenari alternativi**: 
+ 
 a) se la ricerca non rileva nessun guidatore disponibile
  - compare la scritta "viaggio non trovato", con la possibilità del passeggero di ricominciare la ricerca
 
