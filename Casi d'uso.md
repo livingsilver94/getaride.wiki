@@ -23,14 +23,14 @@ Il servizio è in grado di:
 
 
 
-**Prerequisiti**: L'utente deve essere correttamente registrate con mail, nome, cognome, password, data di nascita, numero di telefono e codice patente.
+**Prerequisiti**: L'utente deve essere correttamente registrato con mail, nome, cognome, password, data di nascita, numero di telefono e codice patente.
 
 
 **Scenario di successo principale**: Il guidatore decide di mettere a disposizione il proprio veicolo. L'utente inserisce il suo indirizzo email e password e accede al sito, quindi inserisce una o più tratte indicando data, città di partenza, città di destinazione, orario di partenza, orario di destinazione, numero massimo dei passeggeri e prezzo per ogni tratta. L’utente viene quindi reindirizzato nella homepage e compare un messaggio di successo. 
 
 
 **Scenari alternativi**:
-- Se l'utente non ha inserito il codice della patente in fase di registrazione, il sistema avvertirà che non può inserire un viaggio tramite un messaggio di errore
+- Se l'utente non ha ancora inserito il codice della patente in fase di registrazione, il sistema avvertirà che non può inserire un viaggio tramite un messaggio di errore
 - Se vengono inserite città non valide (inesistenti), il sistema invierà un messaggio di errore
 - Se viene scelta una data per un viaggio entro le 24 ore dell'orario corrente, viene restituito un errore  
 
