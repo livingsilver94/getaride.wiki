@@ -8,11 +8,6 @@ Il servizio è in grado di:
 - permette al solo guidatore di creare un viaggio
 - permettere all'utente passeggero di eseguire una ricerca per trovare il guidatore che soddisfa le sue esigenze
 
-
-- gestire la registrazione degli utenti e la loro indicizzazione all'interno del database
-- permetterere all'utente passeggero di eseguire una ricerca per trovare il guidatore che soddisfa le sue esigenze
-
-
 ### Attori
 
 - **Passeggero**: Utente che può solo prendere parte a uno o più viaggi
